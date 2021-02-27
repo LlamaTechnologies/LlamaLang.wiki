@@ -38,7 +38,7 @@
 ```
 
 ## Semicolon
-Semicolons mark, and therefore they should be at the end of them, the end of a statement.
+Semicolons mark the end of a statement and therefore they should be at the end of them.
 ```
 statement;
 ```
