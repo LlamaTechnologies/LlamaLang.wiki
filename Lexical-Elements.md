@@ -11,7 +11,7 @@
 ```
  if elif else switch case default
  for break continue return
- func goto var prot union const decl
+ func goto var prot union const
 ```
 
 ## Operators and punctuation
