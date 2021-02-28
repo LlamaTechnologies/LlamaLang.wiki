@@ -7,8 +7,3 @@ i : var = 42  // i has value 42 and inferred static type int32
 j : int32 = i // j has value 42 and static type int32
 u : int32;    // u has garbage value and has static type int32
 ```
-Variable declaration says the compiler that somewhere in the program there is a variable in the current scope with this name and type.  
-They are only allowed in namespaces or global scope.  
-```
-decl x : int32;
-```
