@@ -2,17 +2,31 @@ A namespace is a named and possibly empty sequence of declarations within matchi
 All declarations are nested so to refer to them we should use the `.` (dot) operator.  
 ```
 namespace MyNamespace {
-   x : int;
+   x int
 }
 
-func useX() -> void {
-   print(MyNamespace.x);
+func useX() {
+   print(MyNamespace.x)
 }
 ```
 
 To use the content of a namespace without specifying use the keyword: `using`
-func useX() -> void {
-   using MyNamespace;
-   print(x);
+```
+func useX() {
+   using MyNamespace
+   print(x)
+}
+```
+
+Nested namespaces
+```
+namespace MyNamespace {
+    namespace MyNamespaceInner {
+       x int
+    }
+}
+
+namespace MyNamespace.MyNamespaceInner {
+   x int
 }
 ```
