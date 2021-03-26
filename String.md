@@ -5,8 +5,8 @@ The predeclared string type is: `string`
 
 The length of a string can be discovered using the built-in function `len`.
 ```
-s : string = "Hello world";
-length : uint64 = len(s);
+s  string = "Hello world"
+length uint64 = len(s)
 ```
 
 ## Note
