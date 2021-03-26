@@ -10,16 +10,16 @@ prot {}
 // A prototype named 'Figure' with 4 fields
 // 2 of them private.
 prot Figure {
-	x : int = 42; // Initializes to 42
-	u : float32;
-	_ : float32;  // padding
-	_A : []int
-	_F : func()
+	x int = 42; // Initializes to 42
+	u float32;
+	_ float32;  // padding
+	_A []int
+	_F func()
 }
 ```
 use
 ```
-figure1 : Figure;
+figure1 Figure;
 print(figure1.x)
 ```
 
