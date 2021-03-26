@@ -13,7 +13,7 @@ func IndexRune(s string, r char) void {
 }
 
 func IndexRune(s string, r char) {
-    ret 0;
+    ret 0
 }
 ```
 
@@ -22,7 +22,7 @@ You can take an "infinite" amount of arguments with `...` as type.
 That parameter is represented as an array of arguments.
 ```
 func Print(msg string, args ...) {
-   print(args[0], typeof(args[0]));
+   print(args[0], typeof(args[0]))
 }
 ```
 You can specify multiples types.
@@ -57,9 +57,9 @@ For error handling you can return a second parameter of the _built-in_ type `err
 ```
 // Success error: default error return.
 prot error {
-   code int64 = 0;
-   message string = "";
-   custom_data *$T = null;
+   code int64 = 0
+   message string = ""
+   custom_data *$T = null
 }
 ```
 Example void return
@@ -92,7 +92,7 @@ func Foo(count int32) -> $T, error {
 
 Example of use
 ```
-x $T, err error =  Foo(0);
+x $T, err error =  Foo(0)
 if (err.code != 0) {
    print(err.message)
    exit(err.code)
