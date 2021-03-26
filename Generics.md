@@ -2,8 +2,8 @@ Generics are a way to tell the compiler the value is any type but giving it temp
 They are declared with `$`:  
 ```
 // a, b and the return type are of the same type but does not matter what type.
-func GenericSum(a: $T, b: $T) -> $T {
-    return a + b;
+func GenericSum(a $T, b $T) $T {
+    ret a + b
 }
 ```
 ## compiler notes:
