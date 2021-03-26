@@ -26,6 +26,7 @@
 [     ]     {     }      ;
 .    :      ->
 ```
+Alternatively you can use `and`, `or` and `not` to replace `&&`, `||` `!` respectively.  
 
 ## Literals
 ```
@@ -38,7 +39,7 @@
 ```
 
 ## Semicolon
-Semicolons mark the end of a statement and therefore they should be at the end of them.
+Semicolons mark the end of a statement it is optional but is useful to put 2 statements in a line.
 ```
-statement;
+statement1; statement2
 ```
