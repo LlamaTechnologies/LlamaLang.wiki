@@ -16,8 +16,8 @@ LlamaLang is a general-purpose language designed with game programming in mind. 
 #module MyExecutableName
 
 #main
-func mainFunction(argc: int, argv: []string) -> int {
-    PrintLn("Hello world");
-    return 0;
+func mainFunction(argc int, argv []string) int {
+    PrintLn("Hello world")
+    ret 0
 }
 ```
