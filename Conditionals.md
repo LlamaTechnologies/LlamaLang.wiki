@@ -25,7 +25,7 @@ if (4 < 3) {
    Print("4 is less than 3");
 } elif (4 > 3) {
    Print("4 is grater than 3");
-}else {
+} else {
    // does not execute this code
    Print("4 is equal to 3");
 }
