@@ -2,6 +2,6 @@ A boolean type represents the set of Boolean truth values denoted by the predecl
 The predeclared boolean type is: `bool`
 
 ```
-b1 : bool = false;
-b2 : bool = true;
+b1 bool = false
+b2 bool = true
 ```
