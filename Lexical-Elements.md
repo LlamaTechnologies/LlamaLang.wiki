@@ -24,7 +24,7 @@
 >     <     >=    <=     =
 ++    --    (     )      ,
 [     ]     {     }      ;
-.    :      ->
+.    :      ->    :=
 ```
 Alternatively you can use `and`, `or` and `not` to replace `&&`, `||` `!` respectively.  
 
