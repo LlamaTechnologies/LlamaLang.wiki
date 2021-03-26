@@ -10,7 +10,7 @@
 ## Keywords
 ```
  if elif else switch case default
- for break continue return
+ for break continue ret
  func goto var prot union const
 ```
 
