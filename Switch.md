@@ -3,47 +3,47 @@ It has better performance than an multiple if statements when is dealing with in
 
 Boolean
 ```
-switch(0 > 10) {
-case TRUE:
-    Print("true");
-case FALSE:
-    Print("false");
+switch (0 > 10) {
+case TRUE
+    Print("true")
+case FALSE
+    Print("false")
 }
 ```
 Integer
 ```
-x: int = 10;
+x int = 10;
 switch(x) {
 case 0:
-    Print("x is 0");
+    Print("x is 0")
 case 1:
-    Print("x is 1");
+    Print("x is 1")
 default:
-    Print("x is not equals to 0 or 1");
+    Print("x is not equals to 0 or 1")
 }
 ```
 float
 ```
-x: float64 = 1.0;
+x float64 = 1.0
 switch(x) {
 case 0.0:
-    Print("x is 0.0");
+    Print("x is 0.0")
 case 1.0:
-    Print("x is 1.0");
+    Print("x is 1.0")
 default:
-    Print("x is not equals to 0.0 or 1.0");
+    Print("x is not equals to 0.0 or 1.0")
 }
 ```
 string
 ```
-x: string = "Hello";
+x string = "Hello"
 switch(x) {
 case "Bye":
-    Print("exit...");
+    Print("exit...")
 case "Hello":
-    Print("Welcome!");
+    Print("Welcome!")
 default:
-    Print("invalid command");
+    Print("invalid command")
 }
 ```
 
@@ -53,14 +53,14 @@ Cases in switchstatements dont allow for fallthrough unless specified by the _co
 Example:
 string
 ```
-x: string = "Hello";
+x string = "Hello"
 switch(x) {
 case "Greetings":
-    Print("Oh you are very formal.");
+    Print("Oh you are very formal.")
     #Fallthrough // it will fall through hello case so it will prints "welcome" too.
 case "Hello":
-    Print("Welcome!");
+    Print("Welcome!")
 default:
-    Print("exit...");
+    Print("exit...")
 }
 ```
