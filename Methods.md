@@ -3,12 +3,12 @@ They have a hidden parameter `self` that is of the type _prototype_.
 
 ```
 // Method
-func _prototype_ Identifier(param: int) -> _type {
+func _prototype_ Identifier(param int) _type {
     ...
 }
 
 // Function counterpart
-func Identifier(self: _prototype_,  param: int) -> _type {
+func Identifier(self _prototype_,  param int) _type {
     ...
 }
 ```
@@ -16,12 +16,12 @@ func Identifier(self: _prototype_,  param: int) -> _type {
 Example:
 ```
 prot Figure {
-   area: float64;
+   area float64
 }
 
 func Figure CalcArea() {
     // self is of type 'Figure'
-    self.area = 5.0;
+    self.area = 5.0
 }
 ```
 
@@ -31,17 +31,17 @@ If a method have the compiler directive `#constructor` they are a special kind o
 Given:
 ```
 #costructor
-func MyProt Constructor2(x: int) -> int {
-    self.x = x;
-    return x + 1;
+func MyProt Constructor2(x int) int {
+    self.x = x
+    ret x + 1
 }
 ```
 Used as:
 ```
-myProt : MyProt = MyProt(42); // calls to the method constructor with signature func(int);
+myProt MyProt = MyProt(42) // calls to the method constructor with signature func(int);
 ```
 Equivalent to:
 ```
-myProt : MyProt;
-_ = myProt.Constructor2(42);
+myProt MyProt
+_ = myProt.Constructor2(42)
 ```
