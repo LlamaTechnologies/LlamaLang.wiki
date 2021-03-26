@@ -3,8 +3,8 @@ They are declared with a `annot` keyword.
 
 ```
 annot MyAnnotation {
-   value : string;
-   x : int;
+   value string
+   x     int
 }
 ```
 
