@@ -18,6 +18,6 @@ enum Identifier {
 
 Example of use
 ```
-value : var = ENUM_NAME.VALUE_NAME;
-value2 : ENUM_NAME = ENUM_NAME.VALUE_NAME2;
+value := ENUM_NAME.VALUE_NAME
+value2 ENUM_NAME = ENUM_NAME.VALUE_NAME2
 ```
