@@ -30,3 +30,5 @@ namespace MyNamespace.MyNamespaceInner {
    x int
 }
 ```
+## Implementation
+Evry symbol in a namespace is declared in IR language as `namespace_symbol` and if it is inside nested namespaces `namespcaeoutter_namespaceinner_symbol`
