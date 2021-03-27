@@ -1,11 +1,11 @@
 As many libraries are in C/C++ language it is useful to give the programmer a way use those functions from LlamaLang.  
-The way is through a predefined annotation `@Extern(language = "")`.
+The way is through a compiler directive `#extern LANG`.
 
 C Example
 ```
-@Extern("C")
-func exit(code: int32) -> void;
+#extern C
+func exit(code int32) void
 
-@Extern("C")
-prot HANLDE;
+#extern C
+prot HANLDE
 ```
