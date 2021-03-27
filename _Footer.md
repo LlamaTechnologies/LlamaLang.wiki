@@ -1,1 +1,1 @@
-AoS and SoA, Code-style are not documented!
+Destructors, AoS and SoA, Code-style are not documented!
