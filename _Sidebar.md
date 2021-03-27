@@ -36,6 +36,7 @@
   * [Fallthrough directive](Switch#Fallthrough)
   * [Run directive](Run-directive)
   * [Compiler-only directive](Compiler-only-directive)
+  * [External directive](External-functions)
   * [Constructor directive](Methods#constructors)
 * [Modules](Modules)
 * [Tool chain](Tool-chain)
