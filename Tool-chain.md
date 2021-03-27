@@ -20,9 +20,9 @@ custom_options: "./llama.options"
 in the file `llama.options` you set the options and a code snipet that is generated before compiling the program.
 ```
 #descr "Directory of the dependencies' modules"
-libs_directory : string;
+libs_directory string
 #code
 {
-   libs_directory;
+   libs_directory
 }
 ```
