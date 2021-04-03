@@ -2,9 +2,9 @@ Modules define libraries or executables. A module source is under the `src` fold
 
 ## Basic llama.module structure
 ```
-src_folder: './MyAppSrc'
-module_name: 'MyAppModule'
-export_module_info: true
+src_folder: ./MyAppSrc
+module_name: MyAppModule
+export_mod_info: true
 type: exe | dlib | lib
 ```
 For more information see [Tool chain](Tool-chain)
