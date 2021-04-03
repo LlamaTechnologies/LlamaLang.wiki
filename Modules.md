@@ -1,13 +1,15 @@
 Modules define libraries or executables. A module source is under the `src` folder in the execution path of the compiler or the specified by the llama.module file in the execution path.
 
 ## Basic llama.module structure
+`NOTE:` Is case sensitive!
 ```
 src_folder: ./MyAppSrc
 module_name: MyAppModule
 export_mod_info: true
-type: exe | dlib | lib
+type: EXE | DLL | LIB
 ```
-For more information see [Tool chain](Tool-chain)
+For more information see [Tool chain](Tool-chain)  
+
 ## Example
 Given the folder MyAppFolder with the following structure:
 - MyAppFolder
