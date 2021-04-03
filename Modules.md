@@ -11,7 +11,7 @@ For more information see [Tool chain](Tool-chain)
 ## Example
 Given the folder MyAppFolder with the following structure:
 - MyAppFolder
-  - llama_module.config
+  - llama.module
   - src
 
 If llama.module is found it will use the config file.  
