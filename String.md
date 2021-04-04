@@ -8,6 +8,12 @@ The length of a string can be discovered using the built-in function `len`.
 s  string = "Hello world"
 length uint64 = len(s)
 ```
+#Literals
+```
+s  string  = "Hello world"  //by default every character in the string is uint32
+s  wstring = "Hello world"  // wide string 16bit per char
+s  astring = "Hello world"  // ascii string 7bit per char
+```
 
 ## Note
 String is a complex type with a lot of predefined functions. More on this in the standard library wiki(TODO).
