@@ -33,7 +33,7 @@ ui8  uint8  = 255_UB
 i16  int16  = -097_W
 ui16 uint16 = 0xF5A2_UW
 i32  int32  = -74581_L
-ui32 uint32 = 74581_UL
+ui32 uint32 = 474_581_UL // big numbers can be separated into 3 digits number chunks with _
 i64  int64  = 65478      // by default uint64 is the one used to store integer literals
 ui64 uint64 = 65478_U
 
