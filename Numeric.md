@@ -21,7 +21,7 @@ char        alias for uint8
 wchar       alias for uint16
 uchar       alias for uint32
 ```
-# Literals
+# Numeric Literals
 ```
 binary int8 = 0b1011   // it fill up the higher part with 0s
 hex    uint = 0xFF0B  // starts with 0x or 0X
