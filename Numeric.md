@@ -17,7 +17,7 @@ float64     the set of all IEEE-754 64-bit floating-point numbers
 byte        alias for uint8
 int         alias for int64
 uint        alias for uint64
-char        alias for uint8
+char        alias for int8
 wchar       alias for uint16
 uchar       alias for uint32
 ```
