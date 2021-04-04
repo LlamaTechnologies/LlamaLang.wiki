@@ -27,17 +27,16 @@ binary int8 = 0b1011   // it fill up the higher part with 0s
 hex    uint = 0xFF0B  // starts with 0x or 0X
 oct    int  = 055     // starts with 0
 
-// all integer literals should use upper case letters
-i8   int8   = -127_B
-ui8  uint8  = 255_UB
-i16  int16  = -097_W
-ui16 uint16 = 0xF5A2_UW
-i32  int32  = -74581_L
-ui32 uint32 = 474_581_UL // big numbers can be separated into 3 digits number chunks with _
+i8   int8   = -127b
+ui8  uint8  = 255ub      // can be ub or bu to represent unsigned byte
+i16  int16  = -097w
+ui16 uint16 = 0xF5A2uw   // can be uw or wu to represent unsigned word
+i32  int32  = -74_581l   // big numbers can be separated into 3 digits number chunks with _
+ui32 uint32 = 474_581ul  // can be ul or lu to represent unsigned long
 i64  int64  = 65478      // by default uint64 is the one used to store integer literals
-ui64 uint64 = 65478_U
+ui64 uint64 = 65478u
 
-f32 float32 = 9e+6F // F or F may be used
+f32 float32 = 9e+6f // ends with f
 f64 float64 = -9e-3 // by default float64 is used to store floating points literals
 
 ascii char  = A'H'
