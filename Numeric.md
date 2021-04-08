@@ -28,11 +28,11 @@ hex    uint = 0xFF0B  // starts with 0x or 0X
 oct    int  = 055     // starts with 0
 
 i8   int8   = -127b
-ui8  uint8  = 255ub      // can be ub or bu to represent unsigned byte
+ui8  uint8  = 255ub      // ub represent unsigned byte
 i16  int16  = -097w
-ui16 uint16 = 0xF5A2uw   // can be uw or wu to represent unsigned word
+ui16 uint16 = 0xF5A2uw   // uw represent unsigned word
 i32  int32  = -74_581l   // big numbers can be separated into 3 digits number chunks with _
-ui32 uint32 = 474_581ul  // can be ul or lu to represent unsigned long
+ui32 uint32 = 474_581ul  // ul represent unsigned long
 i64  int64  = 65478      // by default uint64 is the one used to store integer literals
 ui64 uint64 = 65478u
 
