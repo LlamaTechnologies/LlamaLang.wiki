@@ -15,3 +15,8 @@ conv int32 = number
 conv = conv | (sign << 31)
 ```
 ## Explicit
+This works with every type in the program even user defined types.  
+Example:
+```
+
+```
