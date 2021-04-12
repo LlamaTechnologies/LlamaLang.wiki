@@ -18,5 +18,7 @@ conv = conv | (sign << 31)
 This works with every type in the program even user defined types.  
 Example:
 ```
-
+integer type = int
+number uint = 541
+intNum integer = cast(integer, number)
 ```
