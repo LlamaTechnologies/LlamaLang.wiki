@@ -15,6 +15,7 @@
   * [Type Alias](Alias)
   * [Generics](Generics)
   * [Operators and functions](Operators-and-functions)
+* [Casting](Casting)
 * [Functions](Functions)
 * [Error Handling](Functions#Error-handling)
 * [Namespaces](Namespaces)
